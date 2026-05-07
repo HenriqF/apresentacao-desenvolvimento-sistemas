@@ -1,0 +1,17 @@
+GET https://localhost:5000/servico_secreto/abc
+
+###
+
+POST https://localhost:5000/autorizar
+Content-Type: application/json
+
+{
+  "usuario": "roberto",
+  "senha": "senha_segura"
+}
+
+
+###
+
+GET https://localhost:5000/servico_secreto/amgis
+Authorization: Bearer 
