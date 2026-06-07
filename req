@@ -1,0 +1,6 @@
+Flask 
+Authlib 
+requests
+PyJWT
+python-dotenv
+PyGithub

@@ -13,5 +13,5 @@ Content-Type: application/json
 
 ###
 
-GET https://localhost:5000/servico_secreto/amgis
-Authorization: Bearer 
+GET https://localhost:5000/servico_secreto/otrebor
+Authorization: Bearer
