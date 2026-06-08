@@ -35,7 +35,7 @@ def autorizar():
     payload = {
         "sub": usuario,
         "iat": datetime.datetime.now(datetime.timezone.utc),
-        "exp": datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(seconds=10),
+        "exp": datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(seconds=50),
     }
 
     token = jwt.encode(payload, CHAVE_SECRETA, algorithm="HS256")

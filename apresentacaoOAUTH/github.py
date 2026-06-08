@@ -1,4 +1,4 @@
-from flask import Flask, url_for, redirect
+from flask import Flask, redirect
 from authlib.integrations.flask_client import OAuth
 
 import os
@@ -9,7 +9,6 @@ GITHUB_CLIENT_SECRET = os.getenv("GITHUB_CLIENT_SECRET")
 
 app = Flask(__name__)
 app.secret_key = os.getenv("SEGREDO")
-
 
 oauth = OAuth(app)
 github = oauth.register(
@@ -27,8 +26,7 @@ github = oauth.register(
 
 @app.route("/ghub")
 def access_github():
-    redirect_uri = url_for("auth_github", _external=True)
-    return oauth.github.authorize_redirect(redirect_uri)
+    return oauth.github.authorize_redirect("http://127.0.0.1:5000/auth")
 
 @app.route("/auth")
 def auth_github():
@@ -45,14 +43,11 @@ def auth_github():
         if i == 5:
             break
         resposta += f"#{i+1} {linguas[i][1]} ({linguas[i][0]})repositórios <br>"
-
-    resposta += "<br> Colaboração conta também"
-
     return resposta
 
 @app.route("/")
 def main():
-    return '<a href="/ghub">USAR GITHUB</a><br>'
+    return '<a href="/ghub">USAR GITHUB PARA ANALISE</a><br>'
 
 def sort_linguas(repos):
     linguas = {}

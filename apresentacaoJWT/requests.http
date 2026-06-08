@@ -13,5 +13,5 @@ Content-Type: application/json
 
 ###
 
-GET https://localhost:5000/servico_secreto/otrebor
-Authorization: Bearer
+GET https://localhost:5000/servico_secreto/abc
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJyb2JlcnRvIiwiaWF0IjoxNzgwOTQyODM5LCJleHAiOjE3ODA5NDI4ODl9.KM4LnA11acuGaQC_veYQkZ8w-aZPBhuxddNzxgkjrzY
